@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+recursive-include feincms_skynetaccessibility_scanner/static *
+recursive-include feincms_skynetaccessibility_scanner/templates *
+recursive-include feincms_skynetaccessibility_scanner/migrations *

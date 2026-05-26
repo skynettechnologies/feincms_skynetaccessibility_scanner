@@ -1,0 +1,1 @@
+default_app_config = 'feincms_skynetaccessibility_scanner.apps.FeinCMSSkynetScannerConfig'
